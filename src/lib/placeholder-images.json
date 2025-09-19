@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract technology graphic for hero section background.",
+      "imageUrl": "https://picsum.photos/seed/100/1920/1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "blog-1",
+      "description": "Thumbnail for the first blog post.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "blog-2",
+      "description": "Thumbnail for the second blog post.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "blog-3",
+      "description": "Thumbnail for the third blog post.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "cloud computing"
+    }
+  ]
 }
