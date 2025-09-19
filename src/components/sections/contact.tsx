@@ -10,8 +10,9 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { contactSchema, submitContactForm } from "@/app/actions";
+import { submitContactForm } from "@/app/actions";
 import { cn } from "@/lib/utils";
+import { contactSchema } from "@/lib/schemas";
 
 export function ContactSection() {
   const { toast } = useToast();
