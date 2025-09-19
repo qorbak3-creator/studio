@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster";
+import { PageTransition } from '@/components/page-transition';
 
 export const metadata: Metadata = {
   title: 'Innovate Middle East | Driving Innovation in the Region',
@@ -26,7 +27,9 @@ export default function RootLayout({
       </head>
       <body className={cn('min-h-screen font-body antialiased')}>
         <Header />
-        <main className="flex-1">{children}</main>
+        <PageTransition>
+          <main className="flex-1">{children}</main>
+        </PageTransition>
         <Footer />
         <Toaster />
       </body>

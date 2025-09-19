@@ -51,14 +51,14 @@ export function BlogTeaser() {
             {blogPosts.map((post) => (
               <CarouselItem key={post.id} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1">
-                  <Card className="h-full flex flex-col overflow-hidden transition-shadow hover:shadow-xl">
+                  <Card className="h-full flex flex-col overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
                     {post.image && (
-                      <div className="aspect-video relative">
+                      <div className="aspect-video relative overflow-hidden">
                          <Image
                             src={post.image.imageUrl}
                             alt={post.title}
                             fill
-                            className="object-cover"
+                            className="object-cover transition-transform duration-300 group-hover:scale-105"
                             data-ai-hint={post.image.imageHint}
                          />
                       </div>
