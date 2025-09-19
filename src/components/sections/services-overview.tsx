@@ -37,21 +37,24 @@ export function ServicesOverview() {
 
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (
-            <Card key={index} className="flex flex-col text-center items-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
-              <CardHeader>
+            <Card key={index} className="group relative flex flex-col text-center items-center overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+              <CardHeader className="pt-8">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-secondary mb-4">
                   {service.icon}
                 </div>
                 <CardTitle className="font-headline">{service.title}</CardTitle>
               </CardHeader>
-              <CardContent className="flex-grow">
-                <CardDescription>{service.description}</CardDescription>
-              </CardContent>
-              <CardFooter>
-                <Button variant="outline" asChild>
-                  <Link href="#">Learn More</Link>
-                </Button>
-              </CardFooter>
+
+              <div className="absolute inset-0 bg-background/95 p-6 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <CardContent className="flex-grow flex items-center">
+                    <CardDescription className="text-foreground">{service.description}</CardDescription>
+                </CardContent>
+                <CardFooter>
+                    <Button variant="outline" asChild>
+                    <Link href="#">Learn More</Link>
+                    </Button>
+                </CardFooter>
+              </div>
             </Card>
           ))}
         </div>
