@@ -1,3 +1,5 @@
+"use client";
+
 import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel';
 import { cn } from '@/lib/utils';
 import Autoplay from "embla-carousel-autoplay"
